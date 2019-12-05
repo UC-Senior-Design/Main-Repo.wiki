@@ -1,4 +1,4 @@
-# Automating Precise Drone Movements using External Camera(s)
+# GPS Deprived UAV Localization
 
 ## Team Members
 - Matthew Manley - manleymj@mail.uc.edu
@@ -8,21 +8,12 @@
 
 ## Project Background Description
 
-While self-piloting is available in high end drones, it is generally not available in low-cost drones due to a lack of available sensors and computation.
-By augmenting the existing capabilities of a low-cost drone with fixed external cameras and computation, we intend to improve the navigation capabilities of the drone at an affordable price. These external cameras and computation can be scaled out to an arbitrary number of drones without increasing cost. The main challenge we have decided upon is to have the drone play a board game. Board games require very precise movements so we think this will help us in finding the best system for automating drone movement with external cameras.
+Unmanned Aerial Vehicles (UAV) often rely heavily on GPS for autonomous navigation. GPS is not available in all flight environments. Indoor autonomous navigation is often extremely limited. There are many methods used to localize a drone indoors and we will explore and compare some of these methods. External Optical localization and WiFi localization will be researched and used to compare with the precision of GPS. External Optical localization will include the use of multiple external cameras used to localize a quadcopter in a known space. WiFi localization will use existing wireless networks to localize a quadcopter in a known space, but has the possibility to work in an unknown space.
 
 ## Project Problem Statement
 
-This project doesn't have a direct problem to solve, so we created one. We will be using board games as a way to test the drone's precision in its automated movements. Our goal is to have two drones playing each other in chess completely autonomous. The outcomes of the project would be the capability to autonomously control a cheap drone with a cheap camera. This should improve ideas in the field on how precise movements of drones can be accomplished.
-
-## Inadequacy of Current Solutions
-Current solutions to automate drones are costly due to the required hardware. We want to take a cheap, off the shelf drone, and a fixed camera, to improve the flying accuracy of the drone.
-
-## Background Skills/Interests
-
-- Embedded Programming
-- OpenCV
-- Drone Technology
+GPS deprived environments are notoriously difficult for UAV autonomous navigation. GPS allows the UAV to be localized absolutely. Without GPS the UAV will require conditional localization that is based on what is available in the known environment. We wish to further research the complexities of GPS deprived navigation for UAVs.
 
 ## Problem Approach
-* We want to take a camera and point it at a flying drone, using automation we want to enable the drone to stay in a static location based upon input received from the camera
+
+External Optical (EO) and WiFi localization will be explored and compared to known position information. This way any localization data from EO or WiFi can be compared to the already known position information. This will allow for further research into what can be used to improve these methods of localization. Such as a neural network that filters out noise in WiFi localization data or effective use of the scalability of EO with many different UAVs in the same known space.
